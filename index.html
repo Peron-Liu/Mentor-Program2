@@ -1,0 +1,3865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peron 大厂用户研究导师陪跑团</title>
+  <meta name="description" content="Peron 主理的大厂用户研究导师团，提供 1V1 咨询陪跑，帮助市场与用户研究从业者解决职业卡点，实现职级、薪酬双跨越。">
+  <meta name="author" content="Peron">
+  <meta name="robots" content="index,follow">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#002a55">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="大厂用户研究导师团 | Peron主理">
+  <meta property="og:title" content="大厂用户研究导师团 | Peron主理">
+  <meta property="og:description" content="10名+大厂用户研究专家 1V1 咨询陪跑，助你提升专业能力，解决职业卡点。">
+  <meta property="og:image" content="assets/hero-mentorship.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="大厂用户研究导师团 | Peron主理">
+  <meta name="twitter:description" content="10名+大厂用户研究专家 1V1 咨询陪跑，助你提升专业能力，解决职业卡点。">
+  <meta name="twitter:image" content="assets/hero-mentorship.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" as="image" href="assets/hero-mentorship.png">
+  <style>
+    :root {
+      --ink: #10201f;
+      --ink-soft: #31413f;
+      --muted: #6b7875;
+      --line: #d9e1dd;
+      --paper: #f8f5ee;
+      --white: #ffffff;
+      --teal: #0f7b6c;
+      --teal-dark: #07584e;
+      --gold: #b98a3b;
+      --gold-soft: #f2e3c8;
+      --sage: #dfe9e1;
+      --clay: #b76e56;
+      --shadow: 0 18px 45px rgba(16, 32, 31, .12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      letter-spacing: 0;
+    }
+
+    body::selection {
+      color: var(--white);
+      background: var(--teal);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .page {
+      overflow: hidden;
+      padding-bottom: 78px;
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(217, 225, 221, .82);
+      background: rgba(248, 245, 238, .92);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav-inner {
+      width: min(1120px, calc(100% - 32px));
+      min-height: 64px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      background: var(--ink);
+      border-radius: 8px;
+      font-weight: 800;
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 15px;
+      line-height: 1.15;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-text span {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      color: var(--ink-soft);
+      font-size: 14px;
+    }
+
+    .nav-cta,
+    .primary-btn,
+    .secondary-btn {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 0;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+      white-space: nowrap;
+    }
+
+    .nav-cta,
+    .primary-btn {
+      color: var(--white);
+      background: var(--teal);
+      box-shadow: 0 12px 28px rgba(15, 123, 108, .22);
+      font-weight: 700;
+    }
+
+    .nav-cta {
+      padding: 0 16px;
+      font-size: 14px;
+    }
+
+    .primary-btn {
+      padding: 0 20px;
+      font-size: 15px;
+    }
+
+    .secondary-btn {
+      padding: 0 18px;
+      color: var(--ink);
+      background: var(--white);
+      border: 1px solid var(--line);
+      font-weight: 700;
+    }
+
+    .nav-cta:hover,
+    .primary-btn:hover,
+    .secondary-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .hero {
+      position: relative;
+      min-height: calc(100vh - 64px);
+      display: flex;
+      align-items: stretch;
+      border-bottom: 1px solid var(--line);
+      background: var(--ink);
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center right;
+      filter: saturate(.94) contrast(1.02);
+    }
+
+    .hero-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(16, 32, 31, .95) 0%, rgba(16, 32, 31, .78) 36%, rgba(16, 32, 31, .30) 72%, rgba(16, 32, 31, .08) 100%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 74px 0 44px;
+      display: grid;
+      grid-template-columns: minmax(0, 580px) minmax(280px, 1fr);
+      gap: 46px;
+      align-items: center;
+      color: var(--white);
+    }
+
+    .eyebrow {
+      width: fit-content;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 34px;
+      padding: 0 12px;
+      border: 1px solid rgba(242, 227, 200, .36);
+      border-radius: 8px;
+      color: #f7dfb6;
+      background: rgba(255, 255, 255, .08);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .hero h1 {
+      margin: 24px 0 18px;
+      font-size: clamp(36px, 6vw, 72px);
+      line-height: 1.02;
+      letter-spacing: 0;
+    }
+
+    .hero-lead {
+      max-width: 560px;
+      margin: 0;
+      color: rgba(255, 255, 255, .84);
+      font-size: clamp(17px, 2.2vw, 22px);
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-proof {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 560px;
+    }
+
+    .proof-item {
+      min-height: 86px;
+      padding: 14px;
+      border: 1px solid rgba(255, 255, 255, .16);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .09);
+      backdrop-filter: blur(10px);
+    }
+
+    .proof-item strong {
+      display: block;
+      color: #f7dfb6;
+      font-size: 24px;
+      line-height: 1.1;
+    }
+
+    .proof-item span {
+      display: block;
+      margin-top: 8px;
+      color: rgba(255, 255, 255, .78);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .hero-panel {
+      align-self: end;
+      padding: 20px;
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .10);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 18px 60px rgba(0, 0, 0, .22);
+    }
+
+    .panel-title {
+      margin: 0 0 14px;
+      color: rgba(255, 255, 255, .78);
+      font-size: 14px;
+    }
+
+    .price-stack {
+      display: grid;
+      gap: 10px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .12);
+    }
+
+    .price-row span {
+      color: rgba(255, 255, 255, .76);
+      font-size: 13px;
+    }
+
+    .price-row strong {
+      color: #f7dfb6;
+      font-size: 20px;
+      white-space: nowrap;
+    }
+
+    .section {
+      padding: 86px 0;
+      background: var(--paper);
+    }
+
+    .section.white {
+      background: var(--white);
+    }
+
+    .section.ink {
+      color: var(--white);
+      background: var(--ink);
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(260px, 410px);
+      gap: 30px;
+      align-items: end;
+      margin-bottom: 34px;
+    }
+
+    .kicker {
+      display: inline-block;
+      margin-bottom: 12px;
+      color: var(--teal);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .section.ink .kicker {
+      color: #f7dfb6;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(28px, 4vw, 46px);
+      line-height: 1.12;
+      letter-spacing: 0;
+    }
+
+    .section-desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    .section.ink .section-desc {
+      color: rgba(255, 255, 255, .72);
+    }
+
+    .pain-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 380px;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .pain-card {
+      min-height: 124px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      text-align: left;
+      cursor: pointer;
+      transition: transform .18s ease, border .18s ease, box-shadow .18s ease, background .18s ease;
+    }
+
+    .pain-card:hover,
+    .pain-card.active {
+      transform: translateY(-2px);
+      border-color: rgba(15, 123, 108, .42);
+      box-shadow: var(--shadow);
+    }
+
+    .pain-card.active {
+      background: #f3fbf7;
+    }
+
+    .pain-card small {
+      display: block;
+      color: var(--gold);
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .pain-card strong {
+      display: block;
+      margin-top: 10px;
+      font-size: 18px;
+      line-height: 1.35;
+    }
+
+    .pain-card span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .recommend {
+      position: sticky;
+      top: 84px;
+      padding: 22px;
+      border-radius: 8px;
+      background: var(--ink);
+      color: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .recommend-label {
+      color: #f7dfb6;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .recommend h3 {
+      margin: 14px 0 10px;
+      font-size: 24px;
+      line-height: 1.25;
+    }
+
+    .recommend p {
+      margin: 0;
+      color: rgba(255, 255, 255, .76);
+      line-height: 1.7;
+    }
+
+    .recommend-meta {
+      margin: 18px 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .recommend-meta div {
+      padding: 12px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .10);
+    }
+
+    .recommend-meta strong {
+      display: block;
+      color: #f7dfb6;
+      font-size: 18px;
+    }
+
+    .recommend-meta span {
+      display: block;
+      margin-top: 4px;
+      color: rgba(255, 255, 255, .66);
+      font-size: 12px;
+    }
+
+    .diagnosis {
+      margin-bottom: 26px;
+      padding: 22px;
+      border: 1px solid rgba(15, 123, 108, .22);
+      border-radius: 8px;
+      background: #f3fbf7;
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(220px, .75fr);
+      gap: 18px;
+      align-items: center;
+    }
+
+    .diagnosis h3,
+    .package-card h3,
+    .mentor-card h3,
+    .feature-card h3,
+    .qr-card h3 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.28;
+    }
+
+    .diagnosis p,
+    .package-card p,
+    .mentor-card p,
+    .feature-card p,
+    .qr-card p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .diagnosis-price {
+      justify-self: end;
+      text-align: right;
+    }
+
+    .diagnosis-price strong {
+      display: block;
+      color: var(--teal-dark);
+      font-size: 34px;
+      line-height: 1;
+    }
+
+    .diagnosis-price span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .package-group {
+      margin-top: 30px;
+    }
+
+    .package-group h3.group-title {
+      margin: 0 0 14px;
+      color: var(--ink-soft);
+      font-size: 18px;
+    }
+
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .package-grid.four {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .package-card {
+      min-height: 100%;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: 0 10px 24px rgba(16, 32, 31, .06);
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 26px;
+      padding: 0 8px;
+      border-radius: 8px;
+      color: var(--teal-dark);
+      background: #e7f4ef;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .tag.gold {
+      color: #7b5519;
+      background: var(--gold-soft);
+    }
+
+    .package-card h3 {
+      font-size: 20px;
+    }
+
+    .package-meta {
+      margin: 16px 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .package-meta div {
+      padding: 10px;
+      border-radius: 8px;
+      background: #f6f8f6;
+    }
+
+    .package-meta strong {
+      display: block;
+      color: var(--ink);
+      font-size: 16px;
+    }
+
+    .package-meta span {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .detail-btn {
+      width: 100%;
+      min-height: 40px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--ink);
+      background: var(--white);
+      cursor: pointer;
+      font-weight: 800;
+    }
+
+    .package-detail {
+      display: none;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .package-card.open .package-detail {
+      display: block;
+    }
+
+    .package-detail ul,
+    .mentor-card ul,
+    .feature-card ul,
+    .faq-answer ul {
+      margin: 10px 0 0;
+      padding-left: 18px;
+    }
+
+    .package-detail li,
+    .mentor-card li,
+    .feature-card li,
+    .faq-answer li {
+      margin: 6px 0;
+    }
+
+    .mentor-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .mentor-card {
+      padding: 20px;
+      border: 1px solid rgba(255, 255, 255, .14);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .08);
+    }
+
+    .mentor-top {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .avatar {
+      width: 58px;
+      height: 58px;
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      color: var(--ink);
+      background: var(--gold-soft);
+      font-weight: 900;
+    }
+
+    .avatar.teal {
+      color: var(--white);
+      background: var(--teal);
+    }
+
+    .avatar.clay {
+      color: var(--white);
+      background: var(--clay);
+    }
+
+    .mentor-card h3 {
+      color: var(--white);
+      font-size: 20px;
+    }
+
+    .mentor-card p,
+    .mentor-card li {
+      color: rgba(255, 255, 255, .72);
+      font-size: 14px;
+    }
+
+    .mentor-card .tag {
+      color: #f7dfb6;
+      background: rgba(247, 223, 182, .14);
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .feature-card {
+      min-height: 220px;
+      padding: 18px;
+      border-radius: 8px;
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+
+    .feature-num {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+      border-radius: 8px;
+      color: var(--white);
+      background: var(--teal);
+      font-weight: 900;
+    }
+
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      counter-reset: step;
+    }
+
+    .flow-step {
+      min-height: 156px;
+      padding: 18px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .08);
+      border: 1px solid rgba(255, 255, 255, .14);
+      counter-increment: step;
+    }
+
+    .flow-step::before {
+      content: "0" counter(step);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 30px;
+      margin-bottom: 18px;
+      border-radius: 8px;
+      color: #f7dfb6;
+      background: rgba(247, 223, 182, .12);
+      font-weight: 900;
+    }
+
+    .flow-step strong {
+      display: block;
+      color: var(--white);
+      line-height: 1.4;
+    }
+
+    .flow-step span {
+      display: block;
+      margin-top: 8px;
+      color: rgba(255, 255, 255, .68);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .cta-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .benefit-panel {
+      padding: 26px;
+      border-radius: 8px;
+      background: var(--ink);
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .benefit-panel h2 {
+      margin-bottom: 18px;
+    }
+
+    .benefit-list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .benefit-item {
+      padding: 16px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .09);
+      border: 1px solid rgba(255, 255, 255, .14);
+    }
+
+    .benefit-item strong {
+      display: block;
+      color: #f7dfb6;
+      line-height: 1.35;
+    }
+
+    .benefit-item span {
+      display: block;
+      margin-top: 8px;
+      color: rgba(255, 255, 255, .72);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .qr-card {
+      height: 100%;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .qr-card.qr-only {
+      align-items: center;
+      justify-content: center;
+      min-height: 0;
+    }
+
+    .qr-box {
+      width: min(100%, 260px);
+      margin: 0 auto;
+      padding: 0;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: var(--white);
+      overflow: hidden;
+    }
+
+    .qr-box img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      min-height: 62px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 0 18px;
+      border: 0;
+      color: var(--ink);
+      background: transparent;
+      text-align: left;
+      cursor: pointer;
+      font-weight: 800;
+    }
+
+    .faq-question > span:first-child {
+      flex: 1;
+    }
+
+    .faq-icon {
+      width: 28px;
+      height: 28px;
+      flex: 0 0 28px;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      color: var(--teal-dark);
+      background: #e7f4ef;
+      font-weight: 900;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 18px 18px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    .faq-item.open .faq-icon {
+      color: var(--white);
+      background: var(--teal);
+    }
+
+    .section-head.stacked {
+      display: block;
+      max-width: 780px;
+    }
+
+    .section-head.stacked .section-desc {
+      margin-top: 16px;
+      max-width: 700px;
+    }
+
+    .scenario-board {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(360px, 410px);
+      gap: 14px;
+      overflow-x: auto;
+      padding: 4px 2px 18px;
+      scroll-snap-type: x mandatory;
+    }
+
+    .scenario-card {
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: 0 12px 34px rgba(16, 32, 31, .07);
+    }
+
+    .scenario-index {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 46px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      color: var(--white);
+      background: linear-gradient(160deg, var(--ink), var(--teal-dark));
+    }
+
+    .scenario-index strong {
+      font-size: 20px;
+      line-height: 1;
+    }
+
+    .scenario-index span {
+      color: rgba(255, 255, 255, .72);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .scenario-main h3 {
+      margin: 14px 0 0;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    .scenario-subtitle {
+      margin: 8px 0 0;
+      color: var(--teal-dark);
+      font-weight: 800;
+      line-height: 1.5;
+    }
+
+    .scenario-columns {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .scenario-note {
+      padding: 14px;
+      border-radius: 8px;
+      background: #f6f8f6;
+    }
+
+    .scenario-note b {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--gold);
+      font-size: 13px;
+    }
+
+    .scenario-note p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.68;
+    }
+
+    .scenario-path {
+      margin-top: auto;
+      padding: 18px;
+      border-radius: 8px;
+      background: #f2eee3;
+      border: 1px solid var(--gold-soft);
+    }
+
+    .scenario-path span {
+      display: inline-flex;
+      min-height: 26px;
+      align-items: center;
+      padding: 0 8px;
+      border-radius: 8px;
+      color: var(--white);
+      background: var(--teal);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .scenario-path strong {
+      display: block;
+      margin: 14px 0 8px;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    .scenario-path p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .product-ladder {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+
+    .product-tier {
+      min-height: 270px;
+      display: flex;
+      flex-direction: column;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: 0 12px 34px rgba(16, 32, 31, .07);
+    }
+
+    .product-tier.featured {
+      color: var(--white);
+      background: linear-gradient(155deg, var(--ink), #123f3b);
+      border-color: rgba(247, 223, 182, .26);
+      transform: translateY(-8px);
+    }
+
+    .product-tier h3 {
+      margin: 12px 0 10px;
+      font-size: 24px;
+      line-height: 1.25;
+    }
+
+    .product-tier p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .product-tier.featured p {
+      color: rgba(255, 255, 255, .72);
+    }
+
+    .tier-price {
+      margin-top: auto;
+      padding-top: 18px;
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .tier-price strong {
+      font-size: 34px;
+      line-height: 1;
+      color: var(--teal-dark);
+    }
+
+    .product-tier.featured .tier-price strong {
+      color: #f7dfb6;
+    }
+
+    .tier-price span {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.4;
+      text-align: right;
+    }
+
+    .product-tier.featured .tier-price span {
+      color: rgba(255, 255, 255, .64);
+    }
+
+    .plan-toolbar {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin: 30px 0 14px;
+    }
+
+    .plan-toolbar h3 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    .plan-toolbar p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .scroll-hint {
+      color: var(--teal-dark);
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .plan-compare {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(320px, 380px);
+      gap: 14px;
+      overflow-x: auto;
+      padding: 4px 2px 18px;
+      scroll-snap-type: x mandatory;
+    }
+
+    .plan-card {
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      min-height: 720px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: 0 12px 32px rgba(16, 32, 31, .08);
+    }
+
+    .plan-card.highlight {
+      border-color: rgba(185, 138, 59, .45);
+      box-shadow: 0 18px 42px rgba(185, 138, 59, .16);
+    }
+
+    .plan-card h4 {
+      margin: 14px 0 10px;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    .plan-card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .plan-metrics {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin: 16px 0;
+    }
+
+    .plan-metrics div {
+      padding: 11px;
+      border-radius: 8px;
+      background: #f6f8f6;
+    }
+
+    .plan-metrics strong {
+      display: block;
+      font-size: 17px;
+    }
+
+    .plan-metrics span {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .plan-section {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+    }
+
+    .plan-section b {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--teal-dark);
+    }
+
+    .plan-section ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .plan-section li {
+      margin: 6px 0;
+    }
+
+    .mentor-slider {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(460px, 520px);
+      gap: 18px;
+      overflow-x: auto;
+      padding: 4px 2px 18px;
+      scroll-snap-type: x mandatory;
+      align-items: start;
+    }
+
+    .mentor-profile {
+      scroll-snap-align: start;
+      height: 500px;
+      padding: 18px;
+      border: 1px solid rgba(185, 138, 59, .25);
+      border-radius: 8px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .04));
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .18);
+      overflow: hidden;
+    }
+
+    .mentor-hero-card {
+      display: grid;
+      grid-template-columns: 118px minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+      height: 268px;
+      padding: 16px;
+      border-radius: 8px;
+      color: #071721;
+      background: #fbfaf6;
+      border: 1px solid rgba(255, 255, 255, .58);
+    }
+
+    .mentor-photo {
+      display: block;
+      width: 108px;
+      height: 126px;
+      flex: 0 0 auto;
+      margin: 4px auto 0;
+      border-radius: 8px;
+      object-fit: cover;
+      object-position: center;
+      border: 3px solid var(--white);
+      box-shadow: 0 10px 28px rgba(12, 34, 52, .18);
+    }
+
+    .mentor-facts h3 {
+      margin: 0 0 10px;
+      color: #050d14;
+      font-size: 24px;
+      line-height: 1.15;
+    }
+
+    .mentor-fact {
+      display: grid;
+      grid-template-columns: 82px minmax(0, 1fr);
+      gap: 10px;
+      padding: 8px 0;
+      border-top: 1px solid rgba(5, 13, 20, .22);
+      color: #111820;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .mentor-fact b {
+      white-space: nowrap;
+    }
+
+    .mentor-fact span {
+      display: -webkit-box;
+      overflow: hidden;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+    }
+
+    .mentor-profile ul {
+      margin: 14px 0 0;
+      padding-left: 20px;
+      color: rgba(255, 255, 255, .9);
+      font-size: 13.5px;
+      line-height: 1.62;
+    }
+
+    .mentor-profile li {
+      margin: 7px 0;
+    }
+
+    .mentor-profile .tag {
+      color: #f7dfb6;
+      background: rgba(247, 223, 182, .14);
+    }
+
+    .feature-grid {
+      align-items: stretch;
+    }
+
+    .feature-card {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      background:
+        linear-gradient(155deg, rgba(15, 123, 108, .10), transparent 55%),
+        var(--white);
+      box-shadow: 0 14px 34px rgba(16, 32, 31, .08);
+    }
+
+    .feature-card::after {
+      display: none;
+    }
+
+    .feature-card.featured {
+      color: var(--white);
+      background: linear-gradient(150deg, var(--ink), var(--teal-dark));
+    }
+
+    .feature-card.featured p {
+      color: rgba(255, 255, 255, .72);
+    }
+
+    .feature-card.featured .feature-num {
+      color: var(--ink);
+      background: #f7dfb6;
+    }
+
+    .flow-chart {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+      counter-reset: step;
+    }
+
+    .flow-chart::before {
+      content: "";
+      position: absolute;
+      left: 7%;
+      right: 7%;
+      top: 38px;
+      height: 2px;
+      background: linear-gradient(90deg, rgba(247, 223, 182, .12), rgba(247, 223, 182, .72), rgba(247, 223, 182, .12));
+    }
+
+    .flow-node {
+      position: relative;
+      min-height: 170px;
+      padding: 70px 18px 18px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .08);
+      border: 1px solid rgba(255, 255, 255, .14);
+      counter-increment: step;
+    }
+
+    .flow-node::before {
+      content: "0" counter(step);
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: var(--ink);
+      background: #f7dfb6;
+      font-weight: 900;
+      box-shadow: 0 0 0 8px rgba(247, 223, 182, .12);
+    }
+
+    .flow-node::after {
+      content: ">";
+      position: absolute;
+      top: 24px;
+      right: -17px;
+      color: #f7dfb6;
+      font-weight: 900;
+      font-size: 24px;
+    }
+
+    .flow-node:nth-child(4)::after,
+    .flow-node:nth-child(8)::after {
+      display: none;
+    }
+
+    .flow-node strong {
+      display: block;
+      color: var(--white);
+      font-size: 17px;
+      line-height: 1.35;
+    }
+
+    .flow-node span {
+      display: block;
+      margin-top: 8px;
+      color: rgba(255, 255, 255, .68);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .testimonial-card {
+      display: grid;
+      grid-template-columns: 54px minmax(0, 1fr);
+      gap: 12px;
+      padding: 18px;
+      border: 1px solid #d7e9e4;
+      border-radius: 8px;
+      background: #edf6f3;
+      box-shadow: 0 12px 34px rgba(16, 32, 31, .06);
+    }
+
+    .student-avatar {
+      width: 54px;
+      height: 72px;
+      border-radius: 8px;
+      background-image: url("assets/student-portraits.png");
+      background-size: 300% 200%;
+      background-repeat: no-repeat;
+      border: 2px solid var(--white);
+    }
+
+    .student-avatar.s1 { background-position: 0% 0%; }
+    .student-avatar.s2 { background-position: 50% 0%; }
+    .student-avatar.s3 { background-position: 100% 0%; }
+    .student-avatar.s4 { background-position: 0% 100%; }
+    .student-avatar.s5 { background-position: 50% 100%; }
+    .student-avatar.s6 { background-position: 100% 100%; }
+
+    .chat-name {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.3;
+    }
+
+    .chat-bubble {
+      position: relative;
+      margin-top: 8px;
+      padding: 14px;
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: 0 6px 16px rgba(16, 32, 31, .06);
+    }
+
+    .chat-bubble::before {
+      content: "";
+      position: absolute;
+      left: -7px;
+      top: 16px;
+      width: 0;
+      height: 0;
+      border-top: 7px solid transparent;
+      border-bottom: 7px solid transparent;
+      border-right: 8px solid var(--white);
+    }
+
+    .chat-bubble p {
+      margin: 0;
+      color: var(--ink-soft);
+      line-height: 1.7;
+    }
+
+    .chat-result {
+      display: block;
+      margin-top: 10px;
+      color: var(--teal-dark);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .mobile-cta {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 30;
+      display: none;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(248, 245, 238, .94);
+      border-top: 1px solid var(--line);
+      backdrop-filter: blur(18px);
+    }
+
+    .mobile-cta .primary-btn {
+      width: 100%;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        align-items: end;
+      }
+
+      .hero-panel {
+        width: min(560px, 100%);
+      }
+
+      .section-head,
+      .pain-layout,
+      .cta-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .recommend {
+        position: static;
+      }
+
+      .package-grid,
+      .package-grid.four,
+      .mentor-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .feature-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .flow,
+      .flow-chart,
+      .product-ladder,
+      .testimonial-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .scenario-card {
+        grid-template-columns: 76px minmax(0, 1fr);
+      }
+
+      .scenario-path {
+        grid-column: 1 / -1;
+      }
+
+      .mentor-slider {
+        grid-auto-columns: minmax(400px, 500px);
+      }
+
+      .mentor-profile {
+        grid-template-columns: 160px minmax(0, 1fr);
+      }
+
+      .benefit-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        padding-bottom: 76px;
+      }
+
+      .nav-inner {
+        min-height: 58px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .brand-text strong {
+        max-width: 230px;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .hero-media::after {
+        background: linear-gradient(180deg, rgba(16, 32, 31, .92) 0%, rgba(16, 32, 31, .84) 46%, rgba(16, 32, 31, .58) 100%);
+      }
+
+      .hero-inner {
+        padding: 52px 0 28px;
+        gap: 26px;
+      }
+
+      .hero h1 {
+        margin-top: 18px;
+      }
+
+      .hero-proof,
+      .pain-grid,
+      .scenario-columns,
+      .diagnosis,
+      .package-grid,
+      .package-grid.four,
+      .mentor-grid,
+      .feature-grid,
+      .flow,
+      .flow-chart,
+      .product-ladder,
+      .testimonial-grid,
+      .package-meta,
+      .recommend-meta {
+        grid-template-columns: 1fr;
+      }
+
+      .proof-item {
+        min-height: 72px;
+      }
+
+      .hero-actions .primary-btn,
+      .hero-actions .secondary-btn {
+        width: 100%;
+      }
+
+      .section {
+        padding: 58px 0;
+      }
+
+      .section-head {
+        gap: 14px;
+        margin-bottom: 24px;
+      }
+
+      .diagnosis-price {
+        justify-self: start;
+        text-align: left;
+      }
+
+      .feature-card {
+        min-height: auto;
+      }
+
+      .scenario-card {
+        grid-template-columns: 1fr;
+        padding: 18px;
+      }
+
+      .scenario-index {
+        min-height: 74px;
+        flex-direction: row;
+        align-items: center;
+      }
+
+      .scenario-index span {
+        writing-mode: initial;
+      }
+
+      .product-tier.featured {
+        transform: none;
+      }
+
+      .plan-toolbar {
+        align-items: start;
+        flex-direction: column;
+      }
+
+      .scenario-board {
+        grid-auto-columns: 100%;
+      }
+
+      .plan-compare {
+        grid-auto-columns: 100%;
+      }
+
+      .plan-card {
+        min-height: auto;
+      }
+
+      .mentor-slider {
+        grid-auto-columns: 100%;
+      }
+
+      .mentor-profile {
+        min-height: auto;
+        height: auto;
+        overflow: visible;
+        padding: 16px;
+      }
+
+      .mentor-hero-card {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 18px;
+        height: auto;
+      }
+
+      .mentor-photo {
+        width: 116px;
+        height: 136px;
+      }
+
+      .mentor-facts h3 {
+        font-size: 28px;
+      }
+
+      .mentor-fact {
+        grid-template-columns: 82px minmax(0, 1fr);
+        gap: 10px;
+        font-size: 15px;
+      }
+
+      .mentor-fact span {
+        display: block;
+        overflow: visible;
+        -webkit-line-clamp: initial;
+      }
+
+      .flow-chart::before,
+      .flow-node::after {
+        display: none;
+      }
+
+      .mobile-cta {
+        display: block;
+      }
+    }
+
+    /* Premium minimal refresh inspired by the Stitch reference */
+    :root {
+      --ink: #002a55;
+      --ink-soft: #263f5d;
+      --muted: #5f6f82;
+      --line: #e7ebf0;
+      --paper: #f5f6f8;
+      --white: #ffffff;
+      --teal: #003d78;
+      --teal-dark: #002a55;
+      --gold: #8c6717;
+      --gold-soft: #ffe0a1;
+      --sage: #eef3f8;
+      --clay: #d33f49;
+      --shadow: 0 22px 48px rgba(0, 31, 68, .08);
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    .page {
+      width: 100%;
+      margin: 0;
+      overflow: hidden;
+      border: 0;
+      border-radius: 0;
+      background: var(--white);
+      box-shadow: none;
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      border-bottom: 1px solid rgba(231, 235, 240, .9);
+      background: rgba(255, 255, 255, .92);
+    }
+
+    .nav-inner {
+      width: min(1220px, calc(100% - 64px));
+      min-height: 78px;
+    }
+
+    .brand-mark {
+      color: var(--white);
+      background: var(--ink);
+      border-radius: 7px;
+    }
+
+    .brand-text strong {
+      font-size: 19px;
+      color: var(--ink);
+    }
+
+    .brand-text span {
+      color: #708196;
+    }
+
+    .nav-links {
+      gap: 32px;
+      color: #2f4053;
+    }
+
+    .nav-links a {
+      padding: 10px 0;
+    }
+
+    .nav-cta,
+    .primary-btn {
+      border-radius: 0;
+      background: var(--gold);
+      box-shadow: 0 14px 30px rgba(140, 103, 23, .18);
+    }
+
+    .nav-cta {
+      min-width: 116px;
+      background: var(--ink);
+      box-shadow: none;
+    }
+
+    .secondary-btn {
+      border-radius: 0;
+      color: var(--ink);
+      border-color: #cfd8e3;
+      background: rgba(255, 255, 255, .92);
+    }
+
+    .hero {
+      min-height: calc(100vh - 78px);
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+      background: var(--ink);
+    }
+
+    .hero-media img {
+      object-position: center right;
+      filter: saturate(.94) contrast(1.02);
+      opacity: 1;
+    }
+
+    .hero-media::after {
+      background: linear-gradient(90deg, rgba(0, 31, 68, .94) 0%, rgba(0, 31, 68, .82) 42%, rgba(0, 31, 68, .36) 78%, rgba(0, 31, 68, .12) 100%);
+    }
+
+    .hero-inner {
+      width: min(1120px, calc(100% - 64px));
+      grid-template-columns: 1fr;
+      gap: 34px;
+      padding: 112px 0 72px;
+      color: var(--white);
+      text-align: center;
+      justify-items: center;
+    }
+
+    .eyebrow,
+    .kicker {
+      color: #171717;
+      background: #ffd78a;
+      border: 0;
+      border-radius: 999px;
+      letter-spacing: .06em;
+    }
+
+    .hero h1 {
+      max-width: 880px;
+      margin: 0 auto;
+      color: var(--white);
+      font-size: clamp(42px, 5vw, 68px);
+      line-height: 1.12;
+      text-wrap: balance;
+    }
+
+    .hero-lead {
+      max-width: 760px;
+      margin: 24px auto 0;
+      color: rgba(255, 255, 255, .86);
+      font-size: clamp(18px, 1.8vw, 23px);
+      line-height: 1.62;
+    }
+
+    .hero-actions {
+      justify-content: center;
+      margin-top: 54px;
+    }
+
+    .hero-actions .primary-btn {
+      min-width: 260px;
+      min-height: 58px;
+    }
+
+    .hero-actions .secondary-btn {
+      min-width: 170px;
+      min-height: 58px;
+    }
+
+    .hero-proof {
+      width: min(680px, 100%);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+      margin: 50px auto 0;
+      border: 0;
+    }
+
+    .proof-item {
+      min-height: auto;
+      padding: 0 26px;
+      color: var(--white);
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+    }
+
+    .proof-item + .proof-item {
+      border-left: 1px solid rgba(255, 255, 255, .24);
+    }
+
+    .proof-item strong {
+      color: #ffd78a;
+      font-size: 22px;
+    }
+
+    .proof-item:nth-child(3) strong {
+      color: var(--clay);
+    }
+
+    .proof-item span {
+      color: rgba(255, 255, 255, .74);
+      font-size: 14px;
+    }
+
+    .hero-panel {
+      display: none;
+    }
+
+    .panel-title {
+      color: #6a7787;
+      text-align: center;
+    }
+
+    .price-stack {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .price-row {
+      display: block;
+      min-height: 76px;
+      padding: 14px;
+      background: #f7f9fb;
+      border: 1px solid #edf1f5;
+      border-radius: 4px;
+      text-align: center;
+    }
+
+    .price-row span,
+    .price-row strong {
+      display: block;
+    }
+
+    .price-row span {
+      color: #64748a;
+    }
+
+    .price-row strong {
+      margin-top: 8px;
+      color: var(--gold);
+      font-size: 20px;
+    }
+
+    .section {
+      padding: 92px 0;
+      background: #f7f8fa;
+    }
+
+    .section.white,
+    .section:nth-of-type(even) {
+      background: #fff;
+    }
+
+    .section.ink {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    .wrap {
+      width: min(1220px, calc(100% - 64px));
+    }
+
+    .section-head {
+      display: block;
+      margin: 0 auto 62px;
+      text-align: center;
+    }
+
+    .section-head h2 {
+      max-width: 760px;
+      margin: 0 auto;
+      color: var(--ink);
+      font-size: clamp(26px, 3vw, 38px);
+      line-height: 1.25;
+      text-wrap: balance;
+    }
+
+    .section.ink .section-head h2,
+    .section.ink .section-head .section-desc {
+      color: #fff;
+    }
+
+    .section-head .section-desc {
+      max-width: 980px;
+      margin: 18px auto 0;
+      color: #4f5f73;
+      font-size: 18px;
+      line-height: 1.75;
+    }
+
+    #pain .section-desc,
+    #features .section-desc {
+      max-width: none;
+      white-space: nowrap;
+      font-size: 17px;
+    }
+
+    .scenario-board {
+      display: grid;
+      grid-auto-flow: row;
+      grid-auto-columns: initial;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 28px;
+      overflow: visible;
+      padding: 0;
+      align-items: stretch;
+    }
+
+    .scenario-card {
+      display: flex;
+      flex-direction: column;
+      grid-column: span 3;
+      height: 100%;
+      min-height: 0;
+      padding: 26px;
+      border: 1px solid #e8edf3;
+      border-radius: 6px;
+      background: #fff;
+      box-shadow: 0 18px 48px rgba(0, 42, 85, .06);
+    }
+
+    .scenario-card:nth-child(-n+3) {
+      grid-column: span 4;
+    }
+
+    .scenario-card:nth-child(n+4) {
+      grid-column: span 3;
+    }
+
+    .scenario-index {
+      min-height: auto;
+      width: fit-content;
+      padding: 0;
+      color: var(--ink);
+      background: transparent;
+      border-radius: 0;
+    }
+
+    .scenario-index strong {
+      display: inline-grid;
+      min-width: 38px;
+      height: 38px;
+      place-items: center;
+      padding: 0 10px;
+      color: var(--ink);
+      background: #dce9ff;
+      border-radius: 12px;
+      font-size: 15px;
+    }
+
+    .scenario-main h3 {
+      margin-top: 18px;
+      color: var(--ink);
+      font-size: 22px;
+      line-height: 1.35;
+    }
+
+    .scenario-columns {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .scenario-note {
+      padding: 18px;
+      border: 0;
+      border-radius: 0;
+      background: #f3f4f6;
+    }
+
+    .scenario-note b {
+      color: var(--gold);
+    }
+
+    .scenario-note p {
+      color: #24384d;
+      line-height: 1.78;
+    }
+
+    .product-ladder {
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .product-tier {
+      border-color: #e8edf3;
+      border-radius: 6px;
+      background: #fff;
+      box-shadow: 0 18px 48px rgba(0, 42, 85, .06);
+    }
+
+    .product-tier.featured {
+      transform: none;
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    .product-tier h3,
+    .product-tier .tier-price {
+      color: inherit;
+    }
+
+    .tier-tag {
+      background: #eef1f4;
+      color: var(--ink);
+    }
+
+    .product-tier.featured .tier-tag {
+      color: #141414;
+      background: #ffd78a;
+    }
+
+    .product-tier .tag-row .tag:nth-child(2) {
+      max-width: 148px;
+      white-space: normal;
+      line-height: 1.25;
+      text-align: center;
+    }
+
+    .plan-toolbar {
+      margin-top: 58px;
+      margin-bottom: 20px;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .plan-compare {
+      display: grid;
+      grid-auto-flow: row;
+      grid-auto-columns: initial;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 22px;
+      overflow: visible;
+      padding: 0;
+      align-items: stretch;
+    }
+
+    .plan-card {
+      grid-column: span 4;
+      order: initial;
+      min-height: 0;
+      padding: 26px;
+      border: 1px solid #e8edf3;
+      border-radius: 6px;
+      background: #fff;
+      box-shadow: 0 18px 48px rgba(0, 42, 85, .06);
+    }
+
+    .plan-card:nth-child(-n+3) {
+      grid-column: span 4;
+    }
+
+    .plan-card:nth-child(n+4) {
+      grid-column: span 3;
+    }
+
+    .plan-card.highlight {
+      border-color: rgba(0, 42, 85, .18);
+      background: #f7f9fb;
+    }
+
+    .plan-card h3 {
+      color: var(--ink);
+      font-size: 23px;
+      line-height: 1.35;
+    }
+
+    .plan-card h4 {
+      min-height: 62px;
+    }
+
+    .plan-card > p {
+      min-height: 58px;
+    }
+
+    .plan-media {
+      aspect-ratio: 2.48 / 1;
+      height: auto;
+      margin: -26px -26px 22px;
+      overflow: hidden;
+      background: #10201f;
+    }
+
+    .plan-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #10201f;
+    }
+
+    .plan-metrics {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0;
+      margin-top: 18px;
+      padding: 12px 0;
+      border: 0;
+      border-top: 0;
+      border-bottom: 0;
+      background: transparent;
+    }
+
+    .plan-metrics div {
+      padding: 7px 10px;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+    }
+
+    .plan-metrics strong {
+      font-size: 17px;
+    }
+
+    .plan-metrics span {
+      font-size: 12px;
+    }
+
+    .plan-section {
+      border-color: #e6ebf1;
+    }
+
+    .plan-details,
+    .mentor-details {
+      margin-top: 18px;
+      border-top: 1px solid #e6ebf1;
+    }
+
+    .plan-details {
+      margin-top: 16px;
+      border-top: 0;
+    }
+
+    .plan-details summary,
+    .mentor-details summary {
+      padding: 16px 0 0;
+      color: var(--ink);
+      cursor: pointer;
+      font-weight: 800;
+      list-style: none;
+    }
+
+    .plan-details summary::-webkit-details-marker,
+    .mentor-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .plan-details summary::after,
+    .mentor-details summary::after {
+      content: "+";
+      float: right;
+      color: var(--gold);
+      font-weight: 900;
+    }
+
+    .plan-details[open] summary::after,
+    .mentor-details[open] summary::after {
+      content: "−";
+    }
+
+    #mentors.section.ink {
+      position: relative;
+      overflow: hidden;
+      background: #f5f7fa;
+      color: var(--ink);
+      padding-bottom: 34px;
+    }
+
+    #mentors.section.ink::before {
+      content: none;
+    }
+
+    #mentors .wrap {
+      position: relative;
+      z-index: 1;
+    }
+
+    #mentors .section-head h2 {
+      color: var(--ink);
+    }
+
+    #mentors .section-head .section-desc {
+      color: #526273;
+      max-width: none;
+      white-space: nowrap;
+      font-size: 14.5px;
+      line-height: 1.7;
+    }
+
+    #mentors .kicker {
+      color: var(--gold);
+      background: rgba(185, 138, 59, .14);
+    }
+
+    .mentor-slider {
+      grid-auto-columns: minmax(330px, 370px);
+      gap: 28px;
+      padding: 10px 2px 4px;
+      align-items: start;
+    }
+
+    .mentor-profile {
+      height: auto;
+      min-height: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid #e3e8ef;
+      border-radius: 6px;
+      background: #fff;
+      box-shadow: 0 22px 52px rgba(0, 42, 85, .08);
+      overflow: hidden;
+    }
+
+    .mentor-hero-card {
+      position: relative;
+      display: flex;
+      flex: 0 0 auto;
+      flex-direction: column;
+      height: auto;
+      padding: 0;
+      color: var(--ink);
+      background: #fff;
+      border: 0;
+      border-radius: 6px 6px 0 0;
+    }
+
+    .mentor-photo {
+      position: absolute;
+      top: 24px;
+      left: 22px;
+      z-index: 2;
+      width: 74px;
+      height: 74px;
+      margin: 0;
+      border: 3px solid rgba(255, 255, 255, .92);
+      border-radius: 50%;
+      background: #eef3f5;
+      box-shadow: 0 14px 26px rgba(0, 0, 0, .16);
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .mentor-facts {
+      flex: 0 0 auto;
+      padding: 0 22px 18px;
+      background: #fff;
+      color: var(--ink);
+    }
+
+    .mentor-facts h3 {
+      min-height: 122px;
+      margin: 0 -22px 18px;
+      padding: 34px 22px 24px 116px;
+      display: flex;
+      align-items: center;
+      color: #fff;
+      background: var(--ink);
+      font-size: 25px;
+      line-height: 1.18;
+    }
+
+    .mentor-fact {
+      grid-template-columns: 78px minmax(0, 1fr);
+      padding: 8px 0;
+      border-top: 1px solid #e4e9ef;
+      color: #26384d;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .mentor-fact b {
+      color: var(--ink);
+      font-weight: 900;
+    }
+
+    .mentor-fact span {
+      -webkit-line-clamp: 2;
+    }
+
+    .mentor-details {
+      margin: 0 22px 22px;
+      border: 1px solid #d8e0ea;
+      border-radius: 0;
+    }
+
+    .mentor-details summary {
+      padding: 12px 16px;
+      color: var(--ink);
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .mentor-details summary::after {
+      margin-left: 10px;
+      float: none;
+    }
+
+    .mentor-profile ul {
+      margin: 0;
+      padding: 0 18px 18px 34px;
+      color: #26384d;
+      font-size: 13.5px;
+      line-height: 1.75;
+    }
+
+    .mentor-profile li {
+      margin: 8px 0;
+    }
+
+    #mentors > .wrap > .section-desc {
+      color: #526273;
+      font-size: 14px;
+    }
+
+    .mentor-scroll-note {
+      margin-top: 10px !important;
+      margin-bottom: 0;
+      text-align: left;
+    }
+
+    .testimonial-card,
+    .feature-card,
+    .faq-item {
+      border: 1px solid #e8edf3;
+      border-radius: 6px;
+      background: #fff;
+      box-shadow: 0 18px 48px rgba(0, 42, 85, .06);
+    }
+
+    .feature-grid {
+      gap: 0;
+      border: 1px solid #e8edf3;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .feature-card {
+      box-shadow: none;
+      border: 0;
+      border-right: 1px solid #e8edf3;
+      border-radius: 0;
+      background: #fff;
+    }
+
+    .feature-card:last-child {
+      border-right: 0;
+    }
+
+    .feature-card.featured {
+      background: #fff;
+    }
+
+    .feature-card.featured h3,
+    .feature-card.featured p {
+      color: var(--ink);
+    }
+
+    .feature-card.featured .feature-num {
+      color: #fff;
+      background: var(--ink);
+    }
+
+    .feature-num,
+    .flow-node::before {
+      color: #fff;
+      background: var(--ink);
+      border-radius: 8px;
+    }
+
+    .flow-chart {
+      grid-template-columns: repeat(8, minmax(96px, 1fr));
+      gap: 18px;
+      align-items: start;
+    }
+
+    .flow-chart::before {
+      top: 32px;
+      background: #d8e5ff;
+    }
+
+    .flow-node {
+      min-height: auto;
+      padding: 0;
+      text-align: center;
+      border: 0;
+      background: transparent;
+      box-shadow: none;
+    }
+
+    .flow-node strong {
+      margin-top: 70px;
+      color: #fff;
+      font-size: 15px;
+    }
+
+    .flow-node::after {
+      display: none;
+    }
+
+    .flow-node span {
+      color: rgba(255, 255, 255, .72);
+      font-size: 13px;
+    }
+
+    .flow-node:last-child::before {
+      background: var(--gold);
+      box-shadow: 0 0 0 6px rgba(255, 216, 138, .24);
+    }
+
+    .cta-layout {
+      max-width: 1080px;
+      margin: 0 auto;
+      grid-template-columns: minmax(0, 1fr) 270px;
+      gap: 20px;
+      padding: 28px;
+      border-radius: 6px;
+      background: var(--ink);
+      align-items: stretch;
+    }
+
+    .benefit-panel {
+      min-height: auto;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      box-shadow: none;
+    }
+
+    .qr-card {
+      display: grid;
+      place-items: center;
+      padding: 18px;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, .14);
+      background: rgba(255, 255, 255, .08);
+      box-shadow: none;
+    }
+
+    .qr-box {
+      width: min(100%, 190px);
+      border-radius: 6px;
+    }
+
+    .qr-card::before {
+      content: "扫一扫立马预约咨询";
+      display: block;
+      margin-bottom: 14px;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 900;
+      text-align: center;
+    }
+
+    .faq-list {
+      width: min(820px, 100%);
+      margin: 0 auto;
+      gap: 18px;
+    }
+
+    .faq-question {
+      padding: 22px 26px;
+      color: var(--ink);
+      font-size: 18px;
+    }
+
+    .faq-answer {
+      padding: 0 26px 24px;
+      color: #26384d;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 1180px) {
+      .scenario-board,
+      .plan-compare {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .scenario-card,
+      .scenario-card:nth-child(-n+3),
+      .scenario-card:nth-child(n+4),
+      .plan-card,
+      .plan-card:nth-child(-n+3),
+      .plan-card:nth-child(n+4) {
+        grid-column: auto;
+      }
+
+      .flow-chart {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .flow-chart::before,
+      .flow-node::after {
+        display: none;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        width: 100%;
+        margin-top: 0;
+        border: 0;
+        border-radius: 0;
+      }
+
+      .nav-inner,
+      .hero-inner,
+      .wrap {
+        width: min(100% - 32px, 1220px);
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .hero-inner {
+        padding: 78px 0 50px;
+        text-align: left;
+        justify-items: stretch;
+      }
+
+      .hero h1 {
+        margin-top: 24px;
+        font-size: 38px;
+      }
+
+      .hero-lead {
+        font-size: 17px;
+      }
+
+      .hero-actions {
+        justify-content: stretch;
+        margin-top: 34px;
+      }
+
+      .hero-proof,
+      .price-stack,
+      .scenario-board,
+      .plan-compare,
+      .flow-chart {
+        grid-template-columns: 1fr;
+      }
+
+      .proof-item {
+        padding: 16px 0;
+      }
+
+      .proof-item + .proof-item {
+        border-left: 0;
+        border-top: 1px solid #d8dee7;
+      }
+
+      .section {
+        padding: 66px 0;
+      }
+
+      .section-head {
+        margin-bottom: 34px;
+        text-align: left;
+      }
+
+      .section-head h2,
+      .section-head .section-desc {
+        margin-left: 0;
+        margin-right: 0;
+      }
+
+      #pain .section-desc,
+      #features .section-desc,
+      #mentors .section-head .section-desc {
+        white-space: normal;
+      }
+
+      .scenario-card {
+        min-height: auto;
+      }
+
+      .plan-media {
+        aspect-ratio: 2.48 / 1;
+        height: auto;
+      }
+
+      .mentor-slider {
+        grid-auto-columns: 100%;
+      }
+
+      .mentor-profile {
+        height: auto;
+        overflow: visible;
+      }
+
+      .mentor-photo {
+        width: 72px;
+        height: 72px;
+        top: 22px;
+        left: 20px;
+      }
+
+      .mentor-facts {
+        padding: 0 20px 18px;
+      }
+
+      .mentor-facts h3 {
+        min-height: 116px;
+        margin: 0 -20px 18px;
+        padding: 32px 20px 22px 108px;
+        font-size: 24px;
+      }
+
+      .mentor-details {
+        margin: 0 20px 20px;
+      }
+
+      .feature-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .feature-card {
+        border-right: 0;
+        border-bottom: 1px solid #e8edf3;
+      }
+
+      .cta-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .benefit-panel {
+        min-height: auto;
+      }
+    }
+
+    /* Launch responsive hardening */
+    img {
+      max-width: 100%;
+    }
+
+    html {
+      scroll-padding-top: 86px;
+    }
+
+    .page {
+      padding-bottom: 0;
+    }
+
+    .nav {
+      z-index: 100;
+    }
+
+    .brand,
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-text strong,
+    .brand-text span {
+      display: block;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .section,
+    header {
+      scroll-margin-top: 86px;
+    }
+
+    .scenario-board,
+    .plan-compare,
+    .mentor-slider {
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .plan-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .plan-media {
+      aspect-ratio: 2.48 / 1;
+      height: auto;
+    }
+
+    .plan-card .tag-row {
+      min-height: 30px;
+      align-items: center;
+    }
+
+    .plan-card h4 {
+      min-height: 66px;
+    }
+
+    .plan-card > p {
+      min-height: 64px;
+    }
+
+    .plan-details {
+      margin-top: auto;
+      padding-top: 14px;
+    }
+
+    .plan-details summary {
+      min-height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .plan-details summary::after {
+      float: none;
+      margin-left: 16px;
+    }
+
+    .mentor-profile {
+      height: 100%;
+    }
+
+    #mentors .mentor-slider {
+      align-items: stretch;
+    }
+
+    #mentors .mentor-profile {
+      min-height: 438px;
+    }
+
+    #mentors .mentor-facts {
+      min-height: 328px;
+    }
+
+    .mentor-details {
+      margin-top: auto;
+    }
+
+    @media (max-width: 1180px) {
+      #pain .section-desc,
+      #features .section-desc,
+      #mentors .section-head .section-desc {
+        white-space: normal;
+      }
+
+      .nav-inner {
+        width: min(100% - 40px, 1120px);
+      }
+
+      .nav-links {
+        gap: 20px;
+      }
+
+      .brand-text strong {
+        max-width: 360px;
+      }
+
+      .cta-layout {
+        max-width: 960px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .nav-links a {
+        display: none;
+      }
+
+      .nav-links {
+        display: flex;
+      }
+
+      .product-ladder {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
+      html {
+        scroll-padding-top: 68px;
+      }
+
+      .page {
+        padding-bottom: 78px;
+      }
+
+      .nav-inner {
+        width: min(100% - 28px, 1220px);
+        min-height: 62px;
+      }
+
+      .brand {
+        gap: 10px;
+      }
+
+      .brand-mark {
+        width: 34px;
+        height: 34px;
+        flex: 0 0 34px;
+      }
+
+      .brand-text strong {
+        max-width: calc(100vw - 98px);
+        font-size: 15px;
+      }
+
+      .brand-text span {
+        max-width: calc(100vw - 98px);
+        font-size: 11px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero-media img {
+        object-position: 62% center;
+      }
+
+      .hero-media::after {
+        background: linear-gradient(180deg, rgba(0, 31, 68, .94) 0%, rgba(0, 31, 68, .86) 52%, rgba(0, 31, 68, .68) 100%);
+      }
+
+      .hero-inner {
+        width: min(100% - 32px, 1220px);
+        padding: 68px 0 44px;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+        line-height: 1.14;
+      }
+
+      .hero-lead {
+        max-width: 22em;
+        font-size: 16px;
+        line-height: 1.68;
+      }
+
+      .hero-actions .primary-btn {
+        width: 100%;
+        min-width: 0;
+      }
+
+      .hero-proof {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin-top: 34px;
+      }
+
+      .proof-item {
+        padding: 0 8px;
+        text-align: center;
+      }
+
+      .proof-item + .proof-item {
+        border-top: 0;
+        border-left: 1px solid rgba(255, 255, 255, .24);
+      }
+
+      .proof-item strong {
+        font-size: 19px;
+      }
+
+      .proof-item span {
+        font-size: 11px;
+        line-height: 1.35;
+      }
+
+      .section {
+        padding: 58px 0;
+      }
+
+      .section-head h2 {
+        font-size: 28px;
+      }
+
+      .section-head .section-desc {
+        font-size: 15px;
+        line-height: 1.7;
+      }
+
+      .scenario-card,
+      .plan-card {
+        padding: 22px;
+      }
+
+      .scenario-main h3,
+      .plan-card h4 {
+        font-size: 21px;
+      }
+
+      .plan-media {
+        aspect-ratio: 2.48 / 1;
+        height: auto;
+        margin: -22px -22px 20px;
+      }
+
+      .plan-card h4,
+      .plan-card > p {
+        min-height: 0;
+      }
+
+      .plan-details {
+        margin-top: 18px;
+      }
+
+      .mentor-slider {
+        gap: 18px;
+      }
+
+      .mentor-fact {
+        grid-template-columns: 76px minmax(0, 1fr);
+      }
+
+      .flow-chart {
+        gap: 18px;
+      }
+
+      .flow-node strong {
+        margin-top: 0;
+      }
+
+      .flow-node::before {
+        position: static;
+        margin: 0 auto 12px;
+      }
+
+      .cta-layout {
+        padding: 22px;
+      }
+
+      .benefit-list {
+        grid-template-columns: 1fr;
+      }
+
+      .qr-card {
+        padding: 18px 16px;
+      }
+
+      .qr-box {
+        width: min(100%, 168px);
+      }
+
+      .mobile-cta {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <nav class="nav" aria-label="主导航">
+      <div class="nav-inner">
+        <a class="brand" href="#top" aria-label="返回顶部">
+          <span class="brand-mark">P</span>
+          <span class="brand-text">
+            <strong>大厂用户研究导师团 | Peron主理</strong>
+            <span>实战名师护航，拿 Offer、升职级、稳步进阶</span>
+          </span>
+        </a>
+        <div class="nav-links">
+          <a href="#pain">职场痛点</a>
+          <a href="#packages">服务介绍</a>
+          <a href="#mentors">导师团</a>
+          <a href="#features">核心亮点</a>
+          <a href="#flow">服务流程</a>
+          <a href="#faq">FAQ</a>
+          <button class="nav-cta" data-scroll="#consult">立即咨询</button>
+        </div>
+      </div>
+    </nav>
+
+    <header id="top" class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-mentorship.png" alt="导师陪跑咨询场景">
+      </div>
+      <div class="hero-inner">
+        <div>
+          <h1>大厂用户研究导师团</h1>
+          <p class="hero-lead">1V1咨询陪跑，助你提升专业能力，解决职业卡点，实现职级、薪酬双跨越</p>
+          <div class="hero-actions">
+            <button class="primary-btn" data-scroll="#consult">预约 15 分钟免费沟通</button>
+          </div>
+          <div class="hero-proof" aria-label="服务背书">
+            <div class="proof-item">
+              <strong>10年+</strong>
+              <span>导师平均用户研究工作经验</span>
+            </div>
+            <div class="proof-item">
+              <strong>10位+</strong>
+              <span>首批入驻大厂用户研究专家</span>
+            </div>
+            <div class="proof-item">
+              <strong>7天</strong>
+              <span>退还费用</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="pain" class="section">
+        <div class="wrap">
+          <div class="section-head stacked">
+            <div>
+              <span class="kicker">CHOOSE YOUR SCENARIO</span>
+              <h2>你是否正遭遇这些职场卡点？</h2>
+              <p class="section-desc">我们结合过往学员辅导案例，整理出7类高频人群的真实场景</p>
+            </div>
+          </div>
+
+          <div class="scenario-board" aria-label="七类完整场景">
+            <article class="scenario-card">
+              <div class="scenario-index"><strong>场景1</strong></div>
+              <div class="scenario-main">
+                <h3>跨行 / 转岗负责用研工作，急需补齐专业、落地项目</h3>
+                <div class="scenario-columns">
+                  <div class="scenario-note"><b>核心痛点</b><p>产品、运营、交互设计等岗位，因为各种原因需要接手用户研究工作，缺乏系统专业基础，不会搭建工作体系，无法独立推进实操项目。</p></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="scenario-card">
+              <div class="scenario-index"><strong>场景2</strong></div>
+              <div class="scenario-main">
+                <h3>小厂从事用研多年，渴望能力进阶、跳槽优质平台</h3>
+                <div class="scenario-columns">
+                  <div class="scenario-note"><b>核心痛点</b><p>在中小型公司任职用研岗位，公司缺乏完善培养体系，没有机会做深度调研项目，专业能力停滞不前，迫切想要提升实力、跳槽到大平台发展。</p></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="scenario-card">
+              <div class="scenario-index"><strong>场景3</strong></div>
+              <div class="scenario-main">
+                <h3>入职大厂，深陷绩效与淘汰焦虑，想要站稳脚跟</h3>
+                <div class="scenario-columns">
+                  <div class="scenario-note"><b>核心痛点</b><p>成功入职大型企业，手握高薪，但大厂高压环境、严苛绩效规则让人倍感焦虑，担心无法达标、被团队淘汰，希望融入团队、稳住岗位、获得领导认可。</p></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="scenario-card">
+              <div class="scenario-index"><strong>场景4</strong></div>
+              <div class="scenario-main">
+                <h3>大厂资深从业者遭遇裁员 / 失业，希望快速再就业、稳住收入</h3>
+                <div class="scenario-columns">
+                  <div class="scenario-note"><b>核心痛点</b><p>长期在大厂稳定履职，因业务调整、裁员等原因被迫离职。常年未参与求职，对当下招聘节奏、面试形式较为陌生，简历投递石沉大海，面试屡屡失利，急于重新就业，防止收入大幅缩水。</p></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="scenario-card">
+              <div class="scenario-index"><strong>场景5</strong></div>
+              <div class="scenario-main">
+                <h3>任职多年薪资倒挂，远低于市场水平，谋求涨薪 & 跳槽</h3>
+                <div class="scenario-columns">
+                  <div class="scenario-note"><b>核心痛点</b><p>在同一公司工作 3 年以上，薪资增长缓慢，出现严重薪资倒挂，收入远低于行业同岗位平均水平，想要通过跳槽、能力升级实现薪资飞跃。</p></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="scenario-card">
+              <div class="scenario-index"><strong>场景6</strong></div>
+              <div class="scenario-main">
+                <h3>乙方转甲方遇阻，缺少甲方经验，求职频频碰壁</h3>
+                <div class="scenario-columns">
+                  <div class="scenario-note"><b>核心痛点</b><p>在调研乙方工作多年，专业基本功扎实，但不熟悉甲方工作逻辑、项目模式，多次投递甲方大厂岗位，止步面试环节，或者无法拿到理想的Offer。</p></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="scenario-card">
+              <div class="scenario-index"><strong>场景7</strong></div>
+              <div class="scenario-main">
+                <h3>应届生零基础想要入行用户研究</h3>
+                <div class="scenario-columns">
+                  <div class="scenario-note"><b>核心痛点</b><p>应届毕业生，无名校背景、无优质实习背书，求职用研岗位处处碰壁；缺少作品集、项目经历和面试表达方法，不清楚如何证明岗位匹配度，也不知道从哪里补齐入行能力。</p></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="packages" class="section white">
+        <div class="wrap">
+          <div class="section-head stacked">
+            <div>
+              <span class="kicker">MENTORSHIP PLANS</span>
+              <h2>服务介绍</h2>
+            </div>
+          </div>
+
+          <div class="product-ladder" aria-label="产品层级">
+            <article class="product-tier">
+              <div class="tag-row"><span class="tag gold">体验入口</span><span class="tag">全人群通用</span></div>
+              <h3>单次深度诊断</h3>
+              <p>适合先判断问题、只解决单个零散问题，或暂时不确定该选哪个陪跑套餐的学员。服务完成后不退费；若购买正式套餐则免费赠送。</p>
+              <div class="tier-price"><strong>499元</strong><span>60 分钟<br>1 对 1 线上沟通</span></div>
+            </article>
+            <article class="product-tier featured">
+              <div class="tag-row"><span class="tag gold">目标冲刺</span><span class="tag">不限次数、时间</span></div>
+              <h3>3 个月陪跑套餐</h3>
+              <p>适合再就业、薪资跃升、乙方转甲方、零基础入行等更明确的求职和转型结果目标。</p>
+              <div class="tier-price"><strong>4,800元</strong><span>定金 2,000<br>验收后尾款 2,800</span></div>
+            </article>
+            <article class="product-tier">
+              <div class="tag-row"><span class="tag gold">深度陪跑</span><span class="tag">不限次数、时间</span></div>
+              <h3>6 个月陪跑套餐</h3>
+              <p>适合转岗接手、小厂进阶、大厂绩效焦虑这类需要长期能力建设、项目纠偏和阶段复盘的目标。</p>
+              <div class="tier-price"><strong>6,800元</strong><span>定金 2,800<br>中期/终期各 2,000</span></div>
+            </article>
+          </div>
+
+          <div class="plan-toolbar">
+            <div>
+              <h3>7大陪跑套餐详情</h3>
+            </div>
+            <span class="scroll-hint">点击展开查看详情</span>
+          </div>
+
+          <div class="plan-compare" aria-label="七个陪跑套餐对比">
+            <article class="plan-card highlight">
+              <div class="plan-media"><img src="assets/plan-scenes/smooth-transition.png" alt="转行跨行场景图" loading="lazy" decoding="async"></div>
+              <div class="tag-row"><span class="tag">套餐1</span><span class="tag gold">6个月 · 不限次数、时间</span></div>
+              <h4>场景1 · 转行/跨行【平滑转型】</h4>
+              <p>适合跨岗接手用研，需要快速补齐方法和落地能力。</p>
+              <div class="plan-metrics"><div><strong>6,800元</strong><span>总费用</span></div><div><strong>2,800元</strong><span>定金</span></div><div><strong>2,000元</strong><span>中期尾款</span></div><div><strong>2,000元</strong><span>终期尾款</span></div></div>
+              <details class="plan-details"><summary>查看详情</summary>
+              <div class="plan-section"><b>服务内容</b><ul><li>梳理岗位完整工作框架，明确日常工作标准、流程与分工。</li><li>针对日常工作和调研项目提供一对一辅导、问题纠偏与阶段性复盘。</li><li>结合企业实际业务，定制专属调研流程与落地规范。</li><li>可搭配知识星球与大厂用户研究实操课，迅速夯实专业基础。</li></ul></div>
+              <div class="plan-section"><b>验收标准</b><ul><li>独立规划、开展日常用研工作。</li><li>可完整落地调研方案、执行与复盘。</li><li>熟练运用定制化调研规范，正常承接岗位全部工作。</li></ul></div>
+              </details>
+            </article>
+
+            <article class="plan-card highlight">
+              <div class="plan-media"><img src="assets/plan-scenes/upward-growth.png" alt="小厂进阶场景图" loading="lazy" decoding="async"></div>
+              <div class="tag-row"><span class="tag">套餐2</span><span class="tag gold">6个月 · 不限次数、时间</span></div>
+              <h4>场景2 · 小厂用研【向上进阶】</h4>
+              <p>适合小厂用研进阶，补齐项目深度与大厂表达。</p>
+              <div class="plan-metrics"><div><strong>6,800元</strong><span>总费用</span></div><div><strong>2,800元</strong><span>定金</span></div><div><strong>2,000元</strong><span>中期尾款</span></div><div><strong>2,000元</strong><span>终期尾款</span></div></div>
+              <details class="plan-details"><summary>查看详情</summary>
+              <div class="plan-section"><b>服务内容</b><ul><li>日常项目、调研方案一对一辅导、纠偏和阶段性复盘。</li><li>深挖过往工作经历，重构项目叙事，拔高项目商业价值。</li><li>一对一打磨大厂风格简历和专业作品集。</li><li>全流程模拟面试、项目深挖应答和业务难题拆解训练。</li><li>求职策略、岗位筛选、投递节奏全程指导。</li></ul></div>
+              <div class="plan-section"><b>验收标准</b><ul><li>个人研究能力和项目交付能力明显提升。</li><li>绩效达到团队平均及以上，摆脱低分困境。</li><li>有跳槽需求时，成功收获至少 1 个大厂正式面试邀约。</li></ul></div>
+              </details>
+            </article>
+
+            <article class="plan-card highlight">
+              <div class="plan-media"><img src="assets/plan-scenes/performance-stability.png" alt="绩效稳定场景图" loading="lazy" decoding="async"></div>
+              <div class="tag-row"><span class="tag">套餐3</span><span class="tag gold">6个月 · 不限次数、时间</span></div>
+              <h4>场景3 · 大厂在职【绩效焦虑】</h4>
+              <p>适合已入职大厂，缓解绩效压力并站稳岗位。</p>
+              <div class="plan-metrics"><div><strong>6,800元</strong><span>总费用</span></div><div><strong>2,800元</strong><span>定金</span></div><div><strong>2,000元</strong><span>中期尾款</span></div><div><strong>2,000元</strong><span>终期尾款</span></div></div>
+              <details class="plan-details"><summary>查看详情</summary>
+              <div class="plan-section"><b>服务内容</b><ul><li>拆解团队目标、绩效规则和领导风格，制定岗位生存与发展策略。</li><li>项目全流程辅导：方案设计、落地执行、数据分析、报告撰写。</li><li>工作成果包装、述职汇报、向上管理专项指导。</li><li>月度工作复盘，针对性优化短板，稳步提升绩效。</li></ul></div>
+              <div class="plan-section"><b>验收标准</b><ul><li>入职落地：顺利通过试用期，成功转正。</li><li>绩效提升：绩效达到团队平均及以上，摆脱低分困境。</li></ul></div>
+              </details>
+            </article>
+
+            <article class="plan-card">
+              <div class="plan-media"><img src="assets/plan-scenes/reemployment.png" alt="大厂再就业场景图" loading="lazy" decoding="async"></div>
+              <div class="tag-row"><span class="tag">套餐4</span><span class="tag gold">3个月 · 不限次数、时间</span></div>
+              <h4>场景4 · 大厂再就业【稳岗增收】</h4>
+              <p>适合大厂离职再就业，重构履历并稳定收入。</p>
+              <div class="plan-metrics"><div><strong>4,800元</strong><span>总费用</span></div><div><strong>2,000元</strong><span>定金</span></div><div><strong>2,800元</strong><span>验收后尾款</span></div><div><strong>3个月</strong><span>周期</span></div></div>
+              <details class="plan-details"><summary>查看详情</summary>
+              <div class="plan-section"><b>服务内容</b><ul><li>全面复盘个人优劣势，结合市场行情规划精准求职赛道。</li><li>深挖多年大厂项目履历，重构叙事逻辑，提炼核心亮点。</li><li>打磨适配大厂招聘标准的简历和作品集，强化职业标签。</li><li>专项训练多年未求职、中年职场常见面试问题。</li><li>解读大厂职级、薪资结构和年度总包，定制谈薪策略。</li></ul></div>
+              <div class="plan-section"><b>验收标准</b><ul><li>成功拿到中大型大厂用户研究相关正式 Offer。</li><li>入职薪资不低于原收入标准，实现收入稳中有升。</li></ul></div>
+              </details>
+            </article>
+
+            <article class="plan-card">
+              <div class="plan-media"><img src="assets/plan-scenes/salary-leap.png" alt="薪资跃升场景图" loading="lazy" decoding="async"></div>
+              <div class="tag-row"><span class="tag">套餐5</span><span class="tag gold">3个月 · 不限次数、时间</span></div>
+              <h4>场景5 · 职场突围【薪阶跃升】</h4>
+              <p>适合薪资停滞或倒挂，希望通过能力升级与跳槽实现收入跃升。</p>
+              <div class="plan-metrics"><div><strong>4,800元</strong><span>总费用</span></div><div><strong>2,000元</strong><span>定金</span></div><div><strong>2,800元</strong><span>验收后尾款</span></div><div><strong>30%+</strong><span>目标涨幅</span></div></div>
+              <details class="plan-details"><summary>查看详情</summary>
+              <div class="plan-section"><b>服务内容</b><ul><li>深度盘点个人能力与过往项目，定位薪资偏低原因。</li><li>重构项目履历，提炼工作价值与核心成果，打造高竞争力简历和作品集。</li><li>全流程面试模拟训练，拆解高频难题与项目深挖题型。</li><li>解读行业薪资体系、大厂职级和总包构成，定制跳槽方向与投递策略。</li><li>一对一指导谈薪逻辑、实战话术与博弈技巧。</li></ul></div>
+              <div class="plan-section"><b>验收标准</b><ul><li>成功拿到优质平台用户研究相关正式 Offer。</li><li>新岗位薪资明显高于原薪酬水平，涨幅不低于 30%。</li></ul></div>
+              </details>
+            </article>
+
+            <article class="plan-card">
+              <div class="plan-media"><img src="assets/plan-scenes/vendor-to-client.png" alt="乙方转甲方场景图" loading="lazy" decoding="async"></div>
+              <div class="tag-row"><span class="tag">套餐6</span><span class="tag gold">3个月 · 不限次数、时间</span></div>
+              <h4>场景6 · 赛道转型【乙方转甲方】</h4>
+              <p>适合乙方用研转甲方，重塑业务表达与项目叙事。</p>
+              <div class="plan-metrics"><div><strong>4,800元</strong><span>总费用</span></div><div><strong>2,000元</strong><span>定金</span></div><div><strong>2,800元</strong><span>验收后尾款</span></div><div><strong>3个月</strong><span>周期</span></div></div>
+              <details class="plan-details"><summary>查看详情</summary>
+              <div class="plan-section"><b>服务内容</b><ul><li>拆解甲乙方用研工作差异，重塑甲方业务思维与工作逻辑。</li><li>重构项目经历与叙事方式，将乙方经验转化为甲方适配能力。</li><li>打磨符合甲方招聘标准的简历和作品集，突出岗位匹配度。</li><li>甲方高频面试题、业务场景题专项训练，补齐面试短板。</li><li>求职方向规划、岗位筛选和投递节奏全程指导。</li></ul></div>
+              <div class="plan-section"><b>验收标准</b><ul><li>成功拿到甲方大厂用户研究相关正式 Offer。</li><li>新岗位薪资实现同步上涨。</li></ul></div>
+              </details>
+            </article>
+
+            <article class="plan-card">
+              <div class="plan-media"><img src="assets/plan-scenes/newcomer-entry.png" alt="萌新入行场景图" loading="lazy" decoding="async"></div>
+              <div class="tag-row"><span class="tag">套餐7</span><span class="tag gold">3个月 · 不限次数、时间</span></div>
+              <h4>场景7 · 萌新入行【零基础上岸】</h4>
+              <p>适合应届生，从零搭建作品集并完成入行求职。</p>
+              <div class="plan-metrics"><div><strong>4,800元</strong><span>总费用</span></div><div><strong>2,000元</strong><span>定金</span></div><div><strong>2,800元</strong><span>验收后尾款</span></div><div><strong>3个月</strong><span>周期</span></div></div>
+              <details class="plan-details"><summary>查看详情</summary>
+              <div class="plan-section"><b>服务内容</b><ul><li>梳理用研行业入门路径、岗位要求与职场发展方向。</li><li>挖掘校园经历，指导搭建模拟项目，从零制作求职作品集。</li><li>逐字打磨简历，突出个人优势，适配校招招聘标准。</li><li>讲解用研入门知识点，开展全流程面试模拟与题型拆解。</li><li>校招岗位筛选、简历投递、面试跟进全程指导。</li></ul></div>
+              <div class="plan-section"><b>验收标准</b><ul><li>掌握用户研究基础专业知识与岗位工作逻辑。</li><li>成功拿到用户研究相关正式 Offer，顺利入行。</li></ul></div>
+              </details>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="mentors" class="section ink">
+        <div class="wrap">
+          <div class="section-head stacked">
+            <div>
+              <span class="kicker">MENTOR TEAM</span>
+              <h2>大厂实战导师团</h2>
+              <p class="section-desc">所有导师均经过严格面试筛选，具备极高实战指导能力与丰富的面试官经验，懂业务、懂招聘，更懂如何帮你在职场拿结果</p>
+            </div>
+          </div>
+
+          <div class="mentor-slider" aria-label="导师资料横向滑动卡片">
+            <article class="mentor-profile">
+              <div class="mentor-hero-card">
+                <img class="mentor-photo" src="assets/mentor-headshots/mentor-01-peron.png" alt="Peron 导师头像" loading="lazy" decoding="async">
+                <div class="mentor-facts">
+                  <h3>Peron</h3>
+                  <div class="mentor-fact"><b>从业年限：</b><span>15年</span></div>
+                  <div class="mentor-fact"><b>大厂经历：</b><span>Nielsen、Kantar、vivo</span></div>
+                  <div class="mentor-fact"><b>行业经验：</b><span>汽车、互联网、手机/3C</span></div>
+                </div>
+              </div>
+              <details class="mentor-details"><summary>查看详细介绍</summary>
+              <ul>
+                <li>Peron在Nielsen、Kantar等乙方头部市场研究公司工作6年，获得了系统性的乙方专业基础训练，操盘过300w的年度调研项目；在同程旅行、vivo工作6年，学会了将洞察能力赋能互联网、智能硬件业务落地；2023年离开职场独立创业3年，更是进一步提升了项目实操能力以及商业闭环打造能力。</li>
+                <li>Peron的职业生涯中，连续2次跳槽实现了100%涨薪，1次60%的涨薪，最终离开职场前年薪接近百万；职业生涯多次跳槽，实现了螺旋式上升。</li>
+                <li>Peron创业后1V1咨询超过百名学员，24年开始年度深度陪跑超过15名学员，拥有丰富的面试求职、咨询陪跑实战经验。</li>
+                <li>Peron从0-1打造了“市场与用户洞察实验室”知识库、“Peron大厂用户研究实操课系列”等产品，给多家知名企业开展企业内训服务，拥有丰富的知识付费、培训经验。</li>
+                <li>Peron是用户研究领域有影响力的IP，“Peron用户研究”全网几万粉丝，同时也是人人都是产品经理平台专栏作家/年度优秀作者。</li>
+              </ul>
+              </details>
+            </article>
+
+            <article class="mentor-profile">
+              <div class="mentor-hero-card">
+                <img class="mentor-photo" src="assets/mentor-headshots/mentor-02-yvonne.png" alt="Yvonne 导师虚拟头像" loading="lazy" decoding="async">
+                <div class="mentor-facts">
+                  <h3>Yvonne</h3>
+                  <div class="mentor-fact"><b>从业年限：</b><span>20年+</span></div>
+                  <div class="mentor-fact"><b>大厂经历：</b><span>东风裕隆、吉利、Babycare</span></div>
+                  <div class="mentor-fact"><b>行业经验：</b><span>汽车（含新能源），互联网电商，智能硬件</span></div>
+                </div>
+              </div>
+              <details class="mentor-details"><summary>查看详细介绍</summary>
+              <ul>
+                <li>兼具用户洞察 + 产品经理复合履历，打通用户洞察、产品规划及定义、商品化落地全链条，同步具备底层用户思维与全局商业思维，把用户需求转化为可盈利的产品方案。</li>
+                <li>13年+汽车整车复合从业经历，长期深耕市场分析与用户洞察，兼具乙方调研底层方法论与甲方产品规划和定义落地实战经验。</li>
+                <li>擅长从零搭建标准化市场 & 用户研究体系，打通产品规划、定义、概念开发、上市运营全生命周期调研链路，熟练运用多类定性定量工具完成用户需求深挖。</li>
+                <li>擅长场景化用户洞察，通过用户出行、消费旅程地图挖掘核心痛点，输出产品定义、交互方案、生态产品开发思路，落地跨界创新项目。</li>
+              </ul>
+              </details>
+            </article>
+
+            <article class="mentor-profile">
+              <div class="mentor-hero-card">
+                <img class="mentor-photo" src="assets/mentor-headshots/mentor-04-dawson.png" alt="YRGUO 导师虚拟头像" loading="lazy" decoding="async">
+                <div class="mentor-facts">
+                  <h3>YRGUO</h3>
+                  <div class="mentor-fact"><b>从业年限：</b><span>15年</span></div>
+                  <div class="mentor-fact"><b>大厂经历：</b><span>联想，荣耀，奇瑞</span></div>
+                  <div class="mentor-fact"><b>行业经验：</b><span>手机，汽车</span></div>
+                </div>
+              </div>
+              <details class="mentor-details"><summary>查看详细介绍</summary>
+              <ul>
+                <li>兼备甲乙方体验咨询经验，15年以上顶尖科技公司（荣耀、联想、vivo）用户体验研究经验，主导500多个AI智能终端与互联网产品的全流程用户研究工作，具备从战略规划到落地执行的端到端交付能力。</li>
+                <li>精通人因工程与认知心理学研究方法，善于构建产品体验标准与评价体系（如AIOS评价体系、用户体验标准规范），主导的体验标准规范研究，直接指导了超30款旗舰智能硬件产品的产品体验。</li>
+                <li>具备出色的数据驱动决策能力，熟练运用SPSS、Excel进行严谨的数据分析，并融合VOC、NPS等数据源，推动产品可用性问题解决率超90%，保障产品上市后无重大体验问题。</li>
+                <li>拥有0到1的团队搭建与跨部门协同经验，将研究流程规范化，提升组织研究效能，有效赋能产品与商业成功。</li>
+              </ul>
+              </details>
+            </article>
+
+            <article class="mentor-profile">
+              <div class="mentor-hero-card">
+                <img class="mentor-photo" src="assets/mentor-headshots/mentor-03-yrguo.png" alt="Dawson 导师虚拟头像" loading="lazy" decoding="async">
+                <div class="mentor-facts">
+                  <h3>Dawson</h3>
+                  <div class="mentor-fact"><b>从业年限：</b><span>9年</span></div>
+                  <div class="mentor-fact"><b>大厂经历：</b><span>GfK、Kantar、Gallup、Nielsen、头部3D打印机企业</span></div>
+                  <div class="mentor-fact"><b>行业经验：</b><span>消费电子、智能硬件（3D打印）、汽车</span></div>
+                </div>
+              </div>
+              <details class="mentor-details"><summary>查看详细介绍</summary>
+              <ul>
+                <li>拥有9年市场洞察与策略复合经验，兼具乙方市场研究（GfK、Kantar、Gallup、Nielsen）底层方法论与甲方产品及营销实战经验，擅长从用户洞察到策略制定、落地执行的全链路闭环。</li>
+                <li>曾担任头部3D打印机公司市场洞察与策略负责人，并出任初创3D打印机公司CMO，具备从0到1搭建标准化市场洞察与战略体系的能力，覆盖新品PMF验证、目标用户画像勾勒、产品渠道摆位、GTM策略制定及产品/广告ROI精准推算。</li>
+                <li>深耕品牌出海、消费电子及汽车行业，拥有丰富的跨行业实操经验，善于结合场景化用户洞察（如用户旅程地图）挖掘核心痛点，输出产品定义、交互方案及生态拓展策略。</li>
+                <li>擅长将用户需求转化为可盈利的产品方案，打通洞察、规划、上市运营全生命周期，具备全局商业思维与落地执行力。</li>
+              </ul>
+              </details>
+            </article>
+
+            <article class="mentor-profile">
+              <div class="mentor-hero-card">
+                <img class="mentor-photo" src="assets/mentor-headshots/mentor-05-shandeng.png" alt="杉灯导师虚拟头像" loading="lazy" decoding="async">
+                <div class="mentor-facts">
+                  <h3>杉灯</h3>
+                  <div class="mentor-fact"><b>从业年限：</b><span>8年</span></div>
+                  <div class="mentor-fact"><b>大厂经历：</b><span>中国移动互联网公司、美的集团、腾讯音乐（TME）</span></div>
+                  <div class="mentor-fact"><b>行业经验：</b><span>互联网，智能硬件</span></div>
+                </div>
+              </div>
+              <details class="mentor-details"><summary>查看详细介绍</summary>
+              <ul>
+                <li>2B+2C全场景复合研究视野：具备极强的业务跨度与场景适应力，横跨商用（2B）、消费级（2C）领域，能够精准切换B端决策逻辑、C端情感体验诉求，赋能复杂业务生态下的产品定义与策略落地。</li>
+                <li>深度定性研究与用户洞察驱动力：具备完善的用户研究方法论体系，擅长从人、事、物、场景多维度拆解分析，深挖高价值用户痛点与情绪内核，推动洞察成果产品化落地，助力业务营收增长。</li>
+                <li>全链路用户体验度量体系构建：擅长从0到1搭建科学、可量化的用户体验度量模型。通过指标拆解与体验监控，将主观体验转化为客观、可追踪的业务数据，实现产品迭代效果的精准衡量。</li>
+                <li>行业体验标准构建与技术前瞻：具备顶层标准设计能力。深度参与AI交互等技术领域的国际/行业体验标准构建（如 IEC TC100 提案等），引领体验标准走入业务实践。</li>
+              </ul>
+              </details>
+            </article>
+
+            <article class="mentor-profile">
+              <div class="mentor-hero-card">
+                <img class="mentor-photo" src="assets/mentor-headshots/mentor-06-alexis.png" alt="Alexis 导师虚拟头像" loading="lazy" decoding="async">
+                <div class="mentor-facts">
+                  <h3>Alexis</h3>
+                  <div class="mentor-fact"><b>从业年限：</b><span>6年+</span></div>
+                  <div class="mentor-fact"><b>大厂经历：</b><span>倍比拓，携程</span></div>
+                  <div class="mentor-fact"><b>行业经验：</b><span>电商，金融，智能硬件，OTA</span></div>
+                </div>
+              </div>
+              <details class="mentor-details"><summary>查看详细介绍</summary>
+              <ul>
+                <li>兼备甲乙方用户体验研究经验，6年以上横跨咨询与互联网出海两大场景。在倍比拓期间服务 OPPO、美的、方太、平安金融、唯品会等多家头部企业，主导体验诊断、监测体系搭建与优化方案落地等全流程项目；现任携程海外事业部用户体验研究经理，统筹机酒核心产线及东南亚、中东区域体验保障，具备从洞察发现到推动产品改动的端到端交付能力。</li>
+                <li>熟用定性访谈、问卷调研、体验监测与数据分析等研究方法，能独立完成问题定义、方案设计与结论输出；善于根据行业特点与业务阶段灵活调整研究侧重，咨询项目中侧重体验现状梳理与持续监测机制搭建，出海业务中则聚焦跨文化用户理解与区域、总部之间的认知对齐。</li>
+                <li>研究结论注重可执行性，能够将用户反馈转化为清晰的体验判断与改动优先级，推动洞察真正进入产品迭代，而非停留在报告层面。</li>
+                <li>具备出色的跨部门协同与团队赋能能力，长期与产品、运营、商务等角色协作，推动用研从被动支持升级为业务主动寻求的战略伙伴；有从 0 到 1 搭建培训体系、带教新人的经验，多次推动体验优化带来可观的业务提升，适合辅导希望系统提升研究能力、或让用研工作更贴近业务结果的从业者。</li>
+              </ul>
+              </details>
+            </article>
+
+            <article class="mentor-profile">
+              <div class="mentor-hero-card">
+                <img class="mentor-photo" src="assets/mentor-headshots/mentor-07-nicole.png" alt="Nicole 导师虚拟头像" loading="lazy" decoding="async">
+                <div class="mentor-facts">
+                  <h3>Nicole</h3>
+                  <div class="mentor-fact"><b>从业年限：</b><span>6年</span></div>
+                  <div class="mentor-fact"><b>大厂经历：</b><span>海尔研发+企划</span></div>
+                  <div class="mentor-fact"><b>行业经验：</b><span>家电、家居家装、智能硬件、出海</span></div>
+                </div>
+              </div>
+              <details class="mentor-details"><summary>查看详细介绍</summary>
+              <ul>
+                <li>毕业后就职于全球头部白电制造大厂，专注制造端+消费端双场景用户研究。主导负责人群&趋势研究、需求洞察、创意转化、新品跟踪、产品优化诊断、敏捷交互等多类型项目，年均招标金额不少于280W。</li>
+                <li>非科班转用研，实现薪资跃增。拥有PMP（项目管理专业人员）认证，熟用定性及定量等研究方法，严格把控项目设计、执行及产出，确保洞察贴合产品研发、迭代升级及市场落地的真实业务节奏。</li>
+                <li>长期深度联动研发、设计、市场等多团队，深知大厂运转逻辑、协同痛点与价值难点。拥有体系化带教方法论及实战经验沉淀，擅长跳出纯理论研究，打破用研与业务的信息壁垒，建立以「用户洞察-产品落地-业务增长」为结果导向思维的职场能力模型。</li>
+              </ul>
+              </details>
+            </article>
+          </div>
+          <p class="section-desc mentor-scroll-note">左右滑动查看更多导师资料</p>
+        </div>
+      </section>
+
+      <section id="results" class="section">
+        <div class="wrap">
+          <div class="section-head stacked">
+            <div>
+              <span class="kicker">RESULT CASES</span>
+              <h2>真实学员案例</h2>
+            </div>
+          </div>
+
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <div class="student-avatar s1"></div>
+              <div>
+                <div class="chat-name"><strong>案例1</strong><span>产品岗转用研</span></div>
+                <div class="chat-bubble">
+                  <p>一位产品岗伙伴，因公司业务调整，转岗全面负责市场调研与用户研究板块。零基础接手新工作，一度无从下手。在辅导过程中，我们先结合《大厂用户研究实操课》帮他补齐整套专业知识，再通过常态化项目陪跑、工作规划指导，一步步梳理工作流程、搭建用研体系、落地实战项目。</p>
+                  <span class="chat-result">最终他顺利完成职业转型，如今已能独立统筹全公司用研相关工作。</span>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card">
+              <div class="student-avatar s2"></div>
+              <div>
+                <div class="chat-name"><strong>案例2</strong><span>小厂用研向上进阶</span></div>
+                <div class="chat-bubble">
+                  <p>学员在小公司深耕用研 3 年多，日常工作内容单一，专业成长遇到明显天花板。他先系统学习大厂用研实操课程夯实功底，同时长期预约项目陪跑，针对日常工作、面试问题逐一拆解优化。</p>
+                  <span class="chat-result">后续在我们的辅导与内推协助下，成功跳槽至行业优质平台，岗位与发展空间大幅提升，目前工作稳定、持续成长。</span>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card">
+              <div class="student-avatar s3"></div>
+              <div>
+                <div class="chat-name"><strong>案例3</strong><span>大厂在职绩效焦虑</span></div>
+                <div class="chat-bubble">
+                  <p>学员从小厂跳槽进入大厂后，被高强度的工作节奏、复杂的团队协作、严格的绩效要求压得喘不过气，长期处于焦虑状态。通过一对一陪跑，我们帮他梳理团队架构、分析个人优劣势、复盘过往工作、规划阶段性目标，优化工作汇报与项目呈现方式。</p>
+                  <span class="chat-result">如今他顺利融入团队，得到直属领导认可，成为团队核心骨干。</span>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card">
+              <div class="student-avatar s4"></div>
+              <div>
+                <div class="chat-name"><strong>案例4</strong><span>大厂再就业</span></div>
+                <div class="chat-bubble">
+                  <p>一名拥有 8 年大厂从业经验的资深用研人员，35 + 年龄阶段遇上公司裁员。久未求职的她海投无果，求职陷入困境。我们帮她复盘自身能力与职场优势，重构项目履历、强化面试能力，规划求职赛道并辅导谈薪。</p>
+                  <span class="chat-result">最终她成功入职另一家头部大厂，薪资同步上涨 20%。</span>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card">
+              <div class="student-avatar s5"></div>
+              <div>
+                <div class="chat-name"><strong>案例5</strong><span>薪资跃升</span></div>
+                <div class="chat-bubble">
+                  <p>学员从业 3 年有余，兢兢业业做事，但年薪仅10万出头，和市场同资历岗位差距巨大。在全程陪跑辅导下，我们帮他重新梳理项目履历、打磨面试能力、规划跳槽方向、指导谈薪策略。</p>
+                  <span class="chat-result">最终他成功入职新平台，年薪直接提升至 30 万 +，实现职业与收入双重突破。</span>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card">
+              <div class="student-avatar s6"></div>
+              <div>
+                <div class="chat-name"><strong>案例6</strong><span>乙方转甲方</span></div>
+                <div class="chat-bubble">
+                  <p>学员拥有 6 年乙方用研经验，决心转型甲方发展，手握不少面试机会，却屡屡因为缺少甲方实战经验、思维模式不匹配而落选。经过专项面试辅导、甲方工作思维重塑、项目经历重构后，他顺利拿到心仪甲方大厂 Offer。</p>
+                  <span class="chat-result">同时实现薪资大幅上涨，完成职业赛道升级。</span>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card">
+              <div class="student-avatar s1"></div>
+              <div>
+                <div class="chat-name"><strong>案例7</strong><span>应届生入行</span></div>
+                <div class="chat-bubble">
+                  <p>一位应届生没有亮眼实习经历，投递简历几乎全部石沉大海。我们帮他从零搭建求职作品集、打磨简历、模拟面试、梳理入行思路。</p>
+                  <span class="chat-result">最终成功拿到用研相关 Offer，顺利踏入行业。</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="wrap">
+          <div class="section-head stacked">
+            <div>
+              <span class="kicker">WHY IT WORKS</span>
+              <h2>产品亮点</h2>
+              <p class="section-desc">陪跑团的价值不在“有人聊聊”，而在每一次辅导之后都有清晰的解决方案、执行清单和下一步推进。</p>
+            </div>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card featured">
+              <div class="feature-num">1</div>
+              <h3>按结果付费</h3>
+              <p>不做口头承诺。约定明确目标，学员全程配合但未达标，按规则免尾款。</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-num">2</div>
+              <h3>全员大厂一线</h3>
+              <p>导师懂业务、懂面试、懂晋升，也知道大厂真实项目如何推进。</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-num">3</div>
+              <h3>过程有记录</h3>
+              <p>每次辅导输出沟通纪要、解决方案和执行清单，方便持续复盘。</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-num">4</div>
+              <h3>主理人仲裁</h3>
+              <p>Peron 参与结果仲裁，统一服务标准，避免交付质量失控。</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-num">5</div>
+              <h3>知识库+课程</h3>
+              <p>知识星球与实操课打底，1 对 1 辅导负责把知识落到真实场景。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="flow" class="section ink">
+        <div class="wrap">
+          <div class="section-head stacked">
+            <div>
+              <span class="kicker">SERVICE FLOW</span>
+              <h2>陪跑流程图</h2>
+              <p class="section-desc">适不适合先判断，目标是否达成按里程碑验收。每一步都有明确产出，不让学员为模糊服务买单。</p>
+            </div>
+          </div>
+
+          <div class="flow-chart">
+            <div class="flow-node"><strong>扫码或私信咨询</strong><span>进入咨询通道，说明个人背景和当前卡点。</span></div>
+            <div class="flow-node"><strong>15 分钟免费沟通</strong><span>初步了解现状与目标，判断是否匹配陪跑。</span></div>
+            <div class="flow-node"><strong>深度诊断或推荐套餐</strong><span>可先做 499 元诊断，也可直接匹配场景套餐。</span></div>
+            <div class="flow-node"><strong>出具诊断建议</strong><span>明确 1 到 2 个推荐路径、目标和学习安排。</span></div>
+            <div class="flow-node"><strong>签约并支付首期</strong><span>合同约定服务内容、验收标准和退费规则。</span></div>
+            <div class="flow-node"><strong>匹配或自选导师</strong><span>根据行业、阶段、目标匹配主带导师。</span></div>
+            <div class="flow-node"><strong>按计划陪跑执行</strong><span>项目辅导、求职训练、复盘清单持续推进。</span></div>
+            <div class="flow-node"><strong>里程碑验收</strong><span>达标支付尾款，未达标按规则执行。</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="consult" class="section white">
+        <div class="wrap">
+          <div class="cta-layout">
+            <div class="benefit-panel">
+              <span class="kicker">FIRST LAUNCH BENEFITS</span>
+              <h2>限时福利</h2>
+              <p class="section-desc">试错成本、时间成本、机会成本，往往远高于一次专业陪跑。首发阶段提供更低风险的体验入口。</p>
+              <div class="benefit-list">
+                <div class="benefit-item">
+                  <strong>诊断赠送</strong>
+                  <span>购买任意套餐，价值 499 元单次深度诊断免费赠送。</span>
+                </div>
+                <div class="benefit-item">
+                  <strong>老学员福利</strong>
+                  <span>原有大厂用户研究实操课老学员，赠送 1 年知识星球会员。</span>
+                </div>
+                <div class="benefit-item">
+                  <strong>前 15 位签约</strong>
+                  <span>赠送 1 年市场&用户洞察实验室知识星球会员。</span>
+                </div>
+              </div>
+            </div>
+
+            <aside class="qr-card qr-only">
+              <div class="qr-box" aria-label="企业微信二维码">
+                <img src="assets/wechat-qr-only.png" alt="企业微信二维码" loading="lazy" decoding="async">
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="wrap">
+          <div class="section-head stacked">
+            <div>
+              <span class="kicker">FAQ</span>
+              <h2>常见问题</h2>
+            </div>
+          </div>
+
+          <div class="faq-list">
+            <article class="faq-item open">
+              <button class="faq-question" aria-expanded="true"><span>Q1：辅导是通过什么形式进行的？</span><span class="faq-icon">−</span></button>
+              <div class="faq-answer">全程采用线上1对1在线会议（腾讯会议/飞书等），每次辅导前会提前沟通议题、发送材料，辅导后输出书面文档。</div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>Q2：每次辅导多长时间？频率是怎样的？</span><span class="faq-icon">+</span></button>
+              <div class="faq-answer"><p>单次辅导：通常为60-120分钟/次，视具体议题可适当调整；</p><p>辅导频率：根据套餐不同，通常为每月2-4次，具体节奏由你和导师协商确定；</p><p>弹性安排：如遇紧急情况（如面试前夜、述职截止前），可申请临时加急辅导（需与导师协商时间）。</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>Q3：导师是固定的还是可以更换？</span><span class="faq-icon">+</span></button>
+              <div class="faq-answer"><p>固定导师制：签约后，我们会为你匹配1位主带导师，全程负责你的陪跑服务，确保对你的情况有持续、深入的了解；</p><p>自由更换权：如果你觉得风格不合、专长不匹配，或任何原因不满意，可以随时申请更换导师，不收取额外费用，次数不限；</p><p>更换流程：联系助教说明情况 → 重新推荐导师 → 你确认      → 新导师接手（会同步所有过往文档，确保无缝衔接）。</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>Q4：我可以自己指定选哪位导师吗？</span><span class="faq-icon">+</span></button>
+              <div class="faq-answer">可以。我们在签约前会提供导师资料卡供你浏览，你可以提出意向导师。但由于导师接单量有限，无法100%保证指定导师有空档。如无法匹配意向导师，我们会推荐背景相似、专长相近的导师供你选择。</div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>Q5：导师和学员之间可以直接联系吗？</span><span class="faq-icon">+</span></button>
+              <div class="faq-answer"><p>平台原则上禁止导师与学员私下交换个人联系方式，所有辅导均通过平台协调安排。这样做是为了：</p><p>保障服务质量：每次辅导都有过程记录，确保交付质量；</p><p>保护双方隐私：避免个人信息泄露；</p><p>防止飞单纠纷：保障你的退款权益不受影响。</p><p>如导师主动索要私人联系方式或诱导私下交易，请向助教反馈，平台将严肃处理。</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>Q6：如果导师中途离职或无法继续服务怎么办？</span><span class="faq-icon">+</span></button>
+              <div class="faq-answer"><p>如因导师个人原因（离职、生病等）无法继续服务，平台将：</p><p>第一时间通知你，并致歉；</p><p>重新匹配同等级别的导师接替；</p><p>接替导师会全面了解你的情况，确保无缝衔接；</p><p>如果重新匹配后你仍不满意，可申请终止后续服务。</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>Q7：服务有合同吗？</span><span class="faq-icon">+</span></button>
+              <div class="faq-answer"><p>有。所有陪跑服务均签署正式电子合同，明确约定：</p><p>服务内容与周期</p><p>验收标准</p><p>收费与退费规则</p><p>双方权利义务</p><p>保密条款</p><p>争议解决方式</p><p>合同具有法律效力，保障双方权益。</p></div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>Q8：这个服务适合所有人吗？</span><span class="faq-icon">+</span></button>
+              <div class="faq-answer"><p>不。我们不建议以下人群购买：</p><p>不愿意投入时间、不愿意配合完成作业的；</p><p>期望“交了钱就能自动变好”的；</p><p>当前完全没有明确目标、抱着“试试看”心态的；</p><p>支付能力严重不足、需要借贷来付费的。</p><p>如果你不确定自己是否适合，建议先购买《单次深度诊断》（499元），我们会给出专业评估。</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="mobile-cta">
+      <button class="primary-btn" data-scroll="#consult">预约 15 分钟免费沟通</button>
+    </div>
+  </div>
+
+  <script>
+    const scenarios = [
+      {
+        title: '转行/跨行「平滑转型」陪跑',
+        copy: '适合临时接手用户研究、专业基础薄弱的人。重点是补齐方法论、搭建工作流程，并把真实业务项目顺利落地。',
+        duration: '6个月',
+        price: '6,800元'
+      },
+      {
+        title: '小厂用研「向上进阶」陪跑',
+        copy: '适合在小公司做用研 3 年以上、希望跳到中大厂的人。重点是提升项目深度、重构履历、训练面试表达。',
+        duration: '6个月',
+        price: '6,800元'
+      },
+      {
+        title: '大厂在职「绩效焦虑」陪跑',
+        copy: '适合已经进入大厂但面临试用期、绩效、协作和向上汇报压力的人。重点是站稳脚跟，获得领导认可。',
+        duration: '6个月',
+        price: '6,800元'
+      },
+      {
+        title: '大厂再就业「稳岗增收」陪跑',
+        copy: '适合大厂裁员或离职后，久未求职、简历和面试能力脱节的人。重点是快速重返优质平台，稳住收入。',
+        duration: '3个月',
+        price: '4,800元'
+      },
+      {
+        title: '职场突围「薪阶跃升」陪跑',
+        copy: '适合任职多年但薪资倒挂的人。重点是重构项目价值、筛选机会、训练谈薪，让新机会匹配真实市场价。',
+        duration: '3个月',
+        price: '4,800元'
+      },
+      {
+        title: '赛道转型「乙方转甲方」陪跑',
+        copy: '适合乙方基本功扎实但甲方岗位面试受阻的人。重点是重塑甲方业务思维，把乙方经验转成岗位匹配证据。',
+        duration: '3个月',
+        price: '4,800元'
+      },
+      {
+        title: '萌新入行「零基础上岸」陪跑',
+        copy: '适合应届生、无实习背书但想进入用户研究岗位的人。重点是作品集、简历、面试和入行认知。',
+        duration: '3个月',
+        price: '4,800元'
+      }
+    ];
+
+    document.querySelectorAll('[data-scroll]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const target = document.querySelector(button.dataset.scroll);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    document.querySelectorAll('.pain-card').forEach((card) => {
+      card.addEventListener('click', () => {
+        const index = Number(card.dataset.case);
+        const item = scenarios[index];
+        document.querySelectorAll('.pain-card').forEach((node) => node.classList.remove('active'));
+        card.classList.add('active');
+        document.querySelector('#recommend-title').textContent = item.title;
+        document.querySelector('#recommend-copy').textContent = item.copy;
+        document.querySelector('#recommend-duration').textContent = item.duration;
+        document.querySelector('#recommend-price').textContent = item.price;
+      });
+    });
+
+    document.querySelectorAll('.detail-btn').forEach((button) => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.package-card');
+        const isOpen = card.classList.toggle('open');
+        button.setAttribute('aria-expanded', String(isOpen));
+        button.textContent = isOpen ? '收起详情' : '查看详情';
+      });
+    });
+
+    document.querySelectorAll('.faq-question').forEach((button) => {
+      button.addEventListener('click', () => {
+        const item = button.closest('.faq-item');
+        const icon = button.querySelector('.faq-icon');
+        const isOpen = item.classList.toggle('open');
+        button.setAttribute('aria-expanded', String(isOpen));
+        icon.textContent = isOpen ? '−' : '+';
+      });
+    });
+  </script>
+</body>
+</html>

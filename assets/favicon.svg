@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Peron">
+  <rect width="64" height="64" rx="14" fill="#002a55"/>
+  <path d="M18 48V16h16.5c7.2 0 12 4.4 12 11.1 0 6.8-4.8 11.3-12 11.3H27V48h-9Zm9-17h6.7c2.8 0 4.5-1.5 4.5-3.9s-1.7-3.8-4.5-3.8H27V31Z" fill="#fff"/>
+  <path d="M14 52h36" stroke="#b98a3b" stroke-width="3" stroke-linecap="round"/>
+</svg>
